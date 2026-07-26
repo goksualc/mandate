@@ -1,0 +1,14 @@
+node_modules/
+.cache/
+demo/logs/
+demo/.addresses.json
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+circuits/policy_check/target/*.gz
+circuits/policy_check/p_*.toml
+*.tgz
+.env
+.env.*
+!.env.example
+.local/

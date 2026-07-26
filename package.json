@@ -1,0 +1,27 @@
+{
+  "name": "mandate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "agents",
+    "sequencer",
+    "packages/*"
+  ],
+  "scripts": {
+    "demo": "./demo/run.sh",
+    "test:circuit": "cd circuits/policy_check && nargo test",
+    "test:contracts": "cd contracts && forge test",
+    "test:agents": "npm run test -w agents",
+    "test:sdk": "npm run test -w @0xgks/mandate-sdk",
+    "build:sdk": "npm run build -w @0xgks/mandate-sdk",
+    "test:mcp": "npm run test -w @0xgks/mandate-mcp",
+    "build:mcp": "npm run build -w @0xgks/mandate-mcp",
+    "misbehave": "tsx demo/misbehave.ts",
+    "setup:local": "tsx scripts/setup-local-mandate.ts",
+    "local:start": "tsx scripts/setup-local-mandate.ts",
+    "local:status": "tsx scripts/local-status.ts",
+    "local:stop": "tsx scripts/local-stop.ts",
+    "local:reset": "tsx scripts/local-reset.ts"
+  }
+}

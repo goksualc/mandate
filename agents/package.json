@@ -1,0 +1,19 @@
+{
+  "name": "@mandate/agents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "selftest": "tsx src/selftest.ts",
+    "test": "tsx src/selftest.ts && tsx src/merkle.test.ts && tsx src/prover.test.ts"
+  },
+  "dependencies": {
+    "@0xgks/mandate-sdk": "*",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
